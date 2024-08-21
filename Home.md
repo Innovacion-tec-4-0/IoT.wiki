@@ -1,0 +1,19 @@
+## Welcome to the Programacion-IoT wiki!
+ # Proyecto PiN
+
+# Tecnicatura Superior en Innovación con Tecnologías 4.0 - ISPC (Cohorte 2023)
+
+### 
+------------------------------------------------------------------------------------------------
+
+#### Integrantes (Nombre y apellido, Email, Usuario de GitHub):
+
+- Ferreyra, Santiago Nicolás |@Ferreyra-Santiago
+
+- Martins, César Lucas |@CesarLucasMartins
+
+- Peña, Romina |@Roryx1
+
+- Trejo, Gastón |@ranitadelamatrix
+
+- Urcola, Ma. Victoria  - victoriaurcola@gmail.com | @MariaVictoria
